@@ -129,8 +129,8 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.075,
-        "outputPrice": 0.11
+        "inputPrice": 0.085,
+        "outputPrice": 0.125
       },
       {
         "name": "qwen3.5-35b-a3b",
@@ -560,7 +560,7 @@
       {
         "name": "deepseek-v4-flash-0731",
         "inputPrice": 0.0456,
-        "outputPrice": 0.3
+        "outputPrice": 0.27
       },
       {
         "name": "deepseek-v4-flash-0731:batch",
@@ -569,8 +569,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.573,
-        "outputPrice": 1.5439
+        "inputPrice": 0.89,
+        "outputPrice": 1.5069
       },
       {
         "name": "deepseek-v4-flash",
@@ -599,8 +599,8 @@
       },
       {
         "name": "deepseek-r1-0528",
-        "inputPrice": 0.571,
-        "outputPrice": 2.286
+        "inputPrice": 0.5,
+        "outputPrice": 2.18
       },
       {
         "name": "deepseek-chat-v3-0324",
@@ -844,8 +844,8 @@
       },
       {
         "name": "gemma-3-4b-it",
-        "inputPrice": 0.05,
-        "outputPrice": 0.1
+        "inputPrice": 0.04,
+        "outputPrice": 0.05
       },
       {
         "name": "gemma-3-12b-it",
@@ -1210,7 +1210,7 @@
       {
         "name": "kimi-k3.1-pro",
         "inputPrice": 0.2403,
-        "outputPrice": 8.4023
+        "outputPrice": 8.1523
       },
       {
         "name": "kimi-k3.1-pro:batch",
@@ -1295,11 +1295,11 @@
       {
         "name": "nemotron-3.5-super-vl",
         "inputPrice": 0.15,
-        "outputPrice": 0.47
+        "outputPrice": 0.45
       },
       {
         "name": "nemotron-3.5-lightning",
-        "inputPrice": 0.07,
+        "inputPrice": 0.05,
         "outputPrice": 0.2
       },
       {
@@ -2294,8 +2294,8 @@
       },
       {
         "name": "glm-5.2",
-        "inputPrice": 0.62,
-        "outputPrice": 2.42
+        "inputPrice": 0.007,
+        "outputPrice": 6.8
       },
       {
         "name": "glm-5.2:batch",
