@@ -1209,8 +1209,8 @@
     "models": [
       {
         "name": "kimi-k3.1-pro",
-        "inputPrice": 0.2403,
-        "outputPrice": 8.1523
+        "inputPrice": 0.253,
+        "outputPrice": 8.8
       },
       {
         "name": "kimi-k3.1-pro:batch",
@@ -1246,11 +1246,6 @@
         "name": "kimi-k2-0905",
         "inputPrice": 0.6,
         "outputPrice": 2.5
-      },
-      {
-        "name": "kimi-k2",
-        "inputPrice": 0.57,
-        "outputPrice": 2.3
       }
     ]
   },
@@ -1299,7 +1294,7 @@
       },
       {
         "name": "nemotron-3.5-lightning",
-        "inputPrice": 0.05,
+        "inputPrice": 0.07,
         "outputPrice": 0.2
       },
       {
@@ -1310,7 +1305,7 @@
       {
         "name": "nemotron-3-ultra-550b-a55b",
         "inputPrice": 0.5,
-        "outputPrice": 2.2
+        "outputPrice": 2.15
       },
       {
         "name": "nemotron-3-super-120b-a12b",
@@ -1764,8 +1759,8 @@
       },
       {
         "name": "gpt-oss-20b",
-        "inputPrice": 0.03,
-        "outputPrice": 0.13
+        "inputPrice": 0.075,
+        "outputPrice": 0.3
       },
       {
         "name": "gpt-oss-20b:batch",
