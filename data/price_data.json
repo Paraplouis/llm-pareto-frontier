@@ -119,8 +119,8 @@
       },
       {
         "name": "qwen3.6-35b-a3b",
-        "inputPrice": 0.107,
-        "outputPrice": 0.805
+        "inputPrice": 0.119,
+        "outputPrice": 0.894
       },
       {
         "name": "qwen3.6-27b",
@@ -134,8 +134,8 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.078,
-        "outputPrice": 0.115
+        "inputPrice": 0.085,
+        "outputPrice": 0.125
       },
       {
         "name": "qwen3.5-35b-a3b",
@@ -574,8 +574,8 @@
       },
       {
         "name": "deepseek-v4-flash-0731",
-        "inputPrice": 0.0458,
-        "outputPrice": 0.27
+        "inputPrice": 0.06,
+        "outputPrice": 0.18
       },
       {
         "name": "deepseek-v4-flash-0731:batch",
@@ -2149,8 +2149,8 @@
       },
       {
         "name": "glm-5.3-flash",
-        "inputPrice": 0.15,
-        "outputPrice": 0.5
+        "inputPrice": 0.0356,
+        "outputPrice": 0.0815
       },
       {
         "name": "glm-5.3-flash:batch",

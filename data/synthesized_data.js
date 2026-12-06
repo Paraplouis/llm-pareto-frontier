@@ -33,7 +33,7 @@ export const data = [
   {"model": "Gemini 3.5 Flash (High)", "elo": 1478, "input_price": 1.5, "output_price": 9.0, "votes": 47406, "organization": "Google"},
   {"model": "GPT-5.5", "elo": 1476, "input_price": 5.0, "output_price": 30.0, "votes": 69649, "organization": "OpenAI"},
   {"model": "Gemini 3.5 Flash (Medium)", "elo": 1476, "input_price": 1.5, "output_price": 9.0, "votes": 46115, "organization": "Google"},
-  {"model": "GLM-5.3-Flash", "elo": 1476, "input_price": 0.15, "output_price": 0.5, "votes": 57426, "organization": "Z.ai"},
+  {"model": "GLM-5.3-Flash", "elo": 1476, "input_price": 0.0356, "output_price": 0.0815, "votes": 57426, "organization": "Z.ai"},
   {"model": "GPT-6 Astra (Max)", "elo": 1475, "input_price": 10.0, "output_price": 50.0, "votes": 21568, "organization": "OpenAI"},
   {"model": "GPT-5.2 Chat (20260210)", "elo": 1475, "input_price": 1.75, "output_price": 14.0, "votes": 35578, "organization": "OpenAI"},
   {"model": "GLM-5.2 (Max)", "elo": 1475, "input_price": 0.007, "output_price": 5.8, "votes": 53923, "organization": "Z.ai"},
