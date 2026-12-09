@@ -74,8 +74,8 @@
       },
       {
         "name": "qwen3.8-flash",
-        "inputPrice": 0.15,
-        "outputPrice": 0.47
+        "inputPrice": 0.113,
+        "outputPrice": 0.382
       },
       {
         "name": "qwen3.8-27b",
@@ -86,6 +86,11 @@
         "name": "qwen3.8-27b:batch",
         "inputPrice": 0.16,
         "outputPrice": 2.0
+      },
+      {
+        "name": "qwen3.8-27b:tee",
+        "inputPrice": 0.034,
+        "outputPrice": 1.25
       },
       {
         "name": "qwen3.8-2.4t-a95b",
@@ -99,8 +104,8 @@
       },
       {
         "name": "qwen3.7-plus",
-        "inputPrice": 0.32,
-        "outputPrice": 1.28
+        "inputPrice": 0.2208,
+        "outputPrice": 0.8808
       },
       {
         "name": "qwen3.7-plus:batch",
@@ -124,12 +129,17 @@
       },
       {
         "name": "qwen3.6-35b-a3b",
-        "inputPrice": 0.12,
+        "inputPrice": 0.1,
         "outputPrice": 0.9
       },
       {
         "name": "qwen3.6-27b",
-        "inputPrice": 0.25,
+        "inputPrice": 0.249,
+        "outputPrice": 2.43
+      },
+      {
+        "name": "qwen3.6-27b:tee",
+        "inputPrice": 0.249,
         "outputPrice": 2.43
       },
       {
@@ -151,6 +161,11 @@
         "name": "qwen3.5-27b",
         "inputPrice": 0.26,
         "outputPrice": 2.6
+      },
+      {
+        "name": "qwen3.5-27b:tee",
+        "inputPrice": 0.18,
+        "outputPrice": 1.5
       },
       {
         "name": "qwen3.5-122b-a10b",
@@ -204,8 +219,8 @@
       },
       {
         "name": "qwen3-coder-30b-a3b-instruct",
-        "inputPrice": 0.07,
-        "outputPrice": 0.28
+        "inputPrice": 0.15,
+        "outputPrice": 0.6
       },
       {
         "name": "qwen3-30b-a3b-instruct-2507",
@@ -266,6 +281,11 @@
         "name": "ergo-1.0",
         "inputPrice": 1.0,
         "outputPrice": 3.0
+      },
+      {
+        "name": "ergo-1.0:tee",
+        "inputPrice": 0.765,
+        "outputPrice": 2.385
       },
       {
         "name": "nova-2-lite-v1",
@@ -559,7 +579,7 @@
       },
       {
         "name": "deepseek-v4.1-flash",
-        "inputPrice": 0.0503,
+        "inputPrice": 0.12,
         "outputPrice": 0.48
       },
       {
@@ -579,8 +599,8 @@
       },
       {
         "name": "deepseek-v4-flash-0731",
-        "inputPrice": 0.06,
-        "outputPrice": 0.18
+        "inputPrice": 0.0458,
+        "outputPrice": 0.27
       },
       {
         "name": "deepseek-v4-flash-0731:batch",
@@ -658,6 +678,11 @@
     "provider": "Google",
     "models": [
       {
+        "name": "gemini-nano-banana-3",
+        "inputPrice": 1.5,
+        "outputPrice": 7.5
+      },
+      {
         "name": "gemini-4-neon",
         "inputPrice": 3.0,
         "outputPrice": 15.0
@@ -713,6 +738,11 @@
         "outputPrice": 7.5
       },
       {
+        "name": "gemini-nano-banana-2.1:batch",
+        "inputPrice": 0.75,
+        "outputPrice": 3.75
+      },
+      {
         "name": "gemini-3.8-flash",
         "inputPrice": 0.825,
         "outputPrice": 4.125
@@ -758,6 +788,11 @@
         "outputPrice": 1.5
       },
       {
+        "name": "gemini-3.1-flash-lite-image:batch",
+        "inputPrice": 0.125,
+        "outputPrice": 0.75
+      },
+      {
         "name": "gemini-3.1-flash-image",
         "inputPrice": 0.5,
         "outputPrice": 3.0
@@ -789,18 +824,23 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0445,
-        "outputPrice": 0.1633
+        "inputPrice": 0.0765,
+        "outputPrice": 0.2295
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
-        "inputPrice": 0.045,
-        "outputPrice": 0.165
+        "inputPrice": 0.0433,
+        "outputPrice": 0.159
       },
       {
         "name": "gemma-4-31b-it",
         "inputPrice": 0.2,
         "outputPrice": 0.4
+      },
+      {
+        "name": "gemma-4-31b-it:tee",
+        "inputPrice": 0.096,
+        "outputPrice": 0.296
       },
       {
         "name": "gemini-3.1-flash-lite-preview",
@@ -1049,8 +1089,8 @@
       },
       {
         "name": "minimax-m3.1-flash",
-        "inputPrice": 0.15,
-        "outputPrice": 0.6
+        "inputPrice": 0.075,
+        "outputPrice": 0.3
       },
       {
         "name": "minimax-m3",
@@ -1264,8 +1304,8 @@
       },
       {
         "name": "nemotron-3-ultra-550b-a55b",
-        "inputPrice": 0.25,
-        "outputPrice": 2.0
+        "inputPrice": 0.5,
+        "outputPrice": 2.2
       },
       {
         "name": "nemotron-3-super-120b-a12b",
@@ -2044,13 +2084,13 @@
     "models": [
       {
         "name": "inkling-2-mini",
-        "inputPrice": 0.0248,
-        "outputPrice": 0.099
+        "inputPrice": 0.06,
+        "outputPrice": 0.24
       },
       {
         "name": "inkling-2-mini:tee",
-        "inputPrice": 0.025,
-        "outputPrice": 0.1
+        "inputPrice": 0.0241,
+        "outputPrice": 0.0965
       },
       {
         "name": "inkling-2-small",
@@ -2164,8 +2204,8 @@
       },
       {
         "name": "glm-5.3-flash",
-        "inputPrice": 0.0399,
-        "outputPrice": 0.0784
+        "inputPrice": 0.105,
+        "outputPrice": 0.34
       },
       {
         "name": "glm-5.3-flash:batch",
@@ -2191,11 +2231,6 @@
         "name": "glm-5.2",
         "inputPrice": 0.007,
         "outputPrice": 5.8
-      },
-      {
-        "name": "glm-5.2:tee",
-        "inputPrice": 0.55,
-        "outputPrice": 1.75
       },
       {
         "name": "glm-5.1",
