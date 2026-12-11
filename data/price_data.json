@@ -90,7 +90,7 @@
       {
         "name": "qwen3.8-27b:tee",
         "inputPrice": 0.034,
-        "outputPrice": 1.44
+        "outputPrice": 1.25
       },
       {
         "name": "qwen3.8-2.4t-a95b",
@@ -149,8 +149,8 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.085,
-        "outputPrice": 0.125
+        "inputPrice": 0.075,
+        "outputPrice": 0.111
       },
       {
         "name": "qwen3.5-35b-a3b",
@@ -165,7 +165,7 @@
       {
         "name": "qwen3.5-27b:tee",
         "inputPrice": 0.18,
-        "outputPrice": 1.725
+        "outputPrice": 1.5
       },
       {
         "name": "qwen3.5-122b-a10b",
@@ -184,8 +184,8 @@
       },
       {
         "name": "qwen3.5-397b-a17b",
-        "inputPrice": 0.5,
-        "outputPrice": 3.6
+        "inputPrice": 0.45,
+        "outputPrice": 3.0
       },
       {
         "name": "qwen3-coder-next",
@@ -214,7 +214,7 @@
       },
       {
         "name": "qwen3-next-80b-a3b-instruct",
-        "inputPrice": 0.1,
+        "inputPrice": 0.09,
         "outputPrice": 1.1
       },
       {
@@ -579,8 +579,8 @@
       },
       {
         "name": "deepseek-v4.1-flash",
-        "inputPrice": 0.12,
-        "outputPrice": 0.48
+        "inputPrice": 0.0498,
+        "outputPrice": 0.1992
       },
       {
         "name": "deepseek-v4.1-flash:batch",
@@ -594,8 +594,8 @@
       },
       {
         "name": "deepseek-v4-pro-0813",
-        "inputPrice": 0.1294,
-        "outputPrice": 4.4
+        "inputPrice": 0.55,
+        "outputPrice": 2.0
       },
       {
         "name": "deepseek-v4-flash-0731",
@@ -609,8 +609,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.4835,
-        "outputPrice": 1.5145
+        "inputPrice": 0.3601,
+        "outputPrice": 1.5015
       },
       {
         "name": "deepseek-v4-flash",
@@ -824,8 +824,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0765,
-        "outputPrice": 0.2295
+        "inputPrice": 0.0329,
+        "outputPrice": 0.1206
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -2029,8 +2029,8 @@
       },
       {
         "name": "hy4",
-        "inputPrice": 0.834,
-        "outputPrice": 2.501
+        "inputPrice": 0.417,
+        "outputPrice": 1.2505
       },
       {
         "name": "hy-mt2-1.8b",
