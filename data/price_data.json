@@ -74,8 +74,8 @@
       },
       {
         "name": "qwen3.8-flash",
-        "inputPrice": 0.113,
-        "outputPrice": 0.382
+        "inputPrice": 0.15,
+        "outputPrice": 0.47
       },
       {
         "name": "qwen3.8-27b",
@@ -89,7 +89,7 @@
       },
       {
         "name": "qwen3.8-27b:tee",
-        "inputPrice": 0.034,
+        "inputPrice": 0.06,
         "outputPrice": 1.25
       },
       {
@@ -149,8 +149,8 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.075,
-        "outputPrice": 0.111
+        "inputPrice": 0.085,
+        "outputPrice": 0.125
       },
       {
         "name": "qwen3.5-35b-a3b",
@@ -564,8 +564,8 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1017",
-        "inputPrice": 0.045,
-        "outputPrice": 0.25
+        "inputPrice": 0.15,
+        "outputPrice": 0.6
       },
       {
         "name": "deepseek-v4.1-flash-1017:batch",
@@ -579,8 +579,8 @@
       },
       {
         "name": "deepseek-v4.1-flash",
-        "inputPrice": 0.0498,
-        "outputPrice": 0.1992
+        "inputPrice": 0.05,
+        "outputPrice": 0.48
       },
       {
         "name": "deepseek-v4.1-flash:batch",
@@ -609,8 +609,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.3601,
-        "outputPrice": 1.5015
+        "inputPrice": 0.89,
+        "outputPrice": 1.5791
       },
       {
         "name": "deepseek-v4-flash",
@@ -824,13 +824,13 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0329,
-        "outputPrice": 0.1206
+        "inputPrice": 0.0675,
+        "outputPrice": 0.2025
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
-        "inputPrice": 0.0433,
-        "outputPrice": 0.159
+        "inputPrice": 0.032,
+        "outputPrice": 0.117
       },
       {
         "name": "gemma-4-31b-it",
@@ -1244,8 +1244,8 @@
       },
       {
         "name": "kimi-k2.6",
-        "inputPrice": 0.95,
-        "outputPrice": 4.0
+        "inputPrice": 0.65,
+        "outputPrice": 3.41
       },
       {
         "name": "kimi-k2.5",
@@ -1299,8 +1299,8 @@
       },
       {
         "name": "nemotron-3.5-lightning",
-        "inputPrice": 0.025,
-        "outputPrice": 0.1
+        "inputPrice": 0.05,
+        "outputPrice": 0.16
       },
       {
         "name": "nemotron-3-ultra-550b-a55b",
@@ -1332,6 +1332,16 @@
   {
     "provider": "OpenAI",
     "models": [
+      {
+        "name": "gpt-6.3-astra",
+        "inputPrice": 8.0,
+        "outputPrice": 40.0
+      },
+      {
+        "name": "gpt-6.3-astra:batch",
+        "inputPrice": 4.0,
+        "outputPrice": 20.0
+      },
       {
         "name": "gpt-6.2-astra-pro",
         "inputPrice": 8.0,
@@ -1683,29 +1693,9 @@
         "outputPrice": 0.36
       },
       {
-        "name": "gpt-5-image",
-        "inputPrice": 10.0,
-        "outputPrice": 10.0
-      },
-      {
-        "name": "gpt-5-pro",
-        "inputPrice": 15.0,
-        "outputPrice": 120.0
-      },
-      {
-        "name": "gpt-5-pro:batch",
-        "inputPrice": 7.5,
-        "outputPrice": 60.0
-      },
-      {
         "name": "gpt-5",
         "inputPrice": 1.25,
         "outputPrice": 10.0
-      },
-      {
-        "name": "gpt-5:batch",
-        "inputPrice": 0.625,
-        "outputPrice": 5.0
       },
       {
         "name": "gpt-5-mini",
@@ -1713,19 +1703,9 @@
         "outputPrice": 2.0
       },
       {
-        "name": "gpt-5-mini:batch",
-        "inputPrice": 0.125,
-        "outputPrice": 1.0
-      },
-      {
         "name": "gpt-5-nano",
         "inputPrice": 0.05,
         "outputPrice": 0.4
-      },
-      {
-        "name": "gpt-5-nano:batch",
-        "inputPrice": 0.025,
-        "outputPrice": 0.2
       },
       {
         "name": "gpt-oss-120b",
@@ -1746,21 +1726,6 @@
         "name": "gpt-oss-20b:batch",
         "inputPrice": 0.024,
         "outputPrice": 0.112
-      },
-      {
-        "name": "o3-pro",
-        "inputPrice": 20.0,
-        "outputPrice": 80.0
-      },
-      {
-        "name": "o3",
-        "inputPrice": 2.0,
-        "outputPrice": 8.0
-      },
-      {
-        "name": "o3:batch",
-        "inputPrice": 1.0,
-        "outputPrice": 4.0
       },
       {
         "name": "gpt-4.1",
@@ -2046,11 +2011,6 @@
         "name": "hy-mt2-7b",
         "inputPrice": 0.074,
         "outputPrice": 0.295
-      },
-      {
-        "name": "hy3",
-        "inputPrice": 0.132,
-        "outputPrice": 0.528
       }
     ]
   },
@@ -2089,8 +2049,8 @@
       },
       {
         "name": "inkling-2-small",
-        "inputPrice": 0.15,
-        "outputPrice": 0.5
+        "inputPrice": 0.3,
+        "outputPrice": 1.0
       },
       {
         "name": "inkling-small",
@@ -2104,8 +2064,8 @@
       },
       {
         "name": "inkling",
-        "inputPrice": 1.25,
-        "outputPrice": 5.0625
+        "inputPrice": 1.2,
+        "outputPrice": 5.0
       }
     ]
   },
@@ -2199,8 +2159,8 @@
       },
       {
         "name": "glm-5.3-flash",
-        "inputPrice": 0.105,
-        "outputPrice": 0.34
+        "inputPrice": 0.074,
+        "outputPrice": 0.24
       },
       {
         "name": "glm-5.3-flash:batch",
