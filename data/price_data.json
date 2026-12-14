@@ -79,8 +79,8 @@
       },
       {
         "name": "qwen3.8-27b",
-        "inputPrice": 0.06,
-        "outputPrice": 1.96
+        "inputPrice": 0.45,
+        "outputPrice": 3.0
       },
       {
         "name": "qwen3.8-27b:batch",
@@ -134,8 +134,8 @@
       },
       {
         "name": "qwen3.6-27b",
-        "inputPrice": 0.249,
-        "outputPrice": 2.43
+        "inputPrice": 0.32,
+        "outputPrice": 3.2
       },
       {
         "name": "qwen3.6-27b:tee",
@@ -184,8 +184,8 @@
       },
       {
         "name": "qwen3.5-397b-a17b",
-        "inputPrice": 0.45,
-        "outputPrice": 3.0
+        "inputPrice": 0.6,
+        "outputPrice": 3.6
       },
       {
         "name": "qwen3-coder-next",
@@ -609,7 +609,7 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.89,
+        "inputPrice": 0.8882,
         "outputPrice": 1.5069
       },
       {
@@ -1014,8 +1014,8 @@
       },
       {
         "name": "muse-glimmer-30b",
-        "inputPrice": 0.3,
-        "outputPrice": 1.2
+        "inputPrice": 0.13,
+        "outputPrice": 0.9
       },
       {
         "name": "muse-glimmer-30b:batch",
@@ -1219,7 +1219,7 @@
     "models": [
       {
         "name": "kimi-k3.1-pro",
-        "inputPrice": 0.253,
+        "inputPrice": 0.23,
         "outputPrice": 8.1
       },
       {
@@ -1299,8 +1299,8 @@
       },
       {
         "name": "nemotron-3.5-lightning",
-        "inputPrice": 0.05,
-        "outputPrice": 0.16
+        "inputPrice": 0.02,
+        "outputPrice": 0.09
       },
       {
         "name": "nemotron-3-ultra-550b-a55b",
@@ -1879,7 +1879,7 @@
     "models": [
       {
         "name": "beam-1.0-501b-a23b",
-        "inputPrice": 0.3,
+        "inputPrice": 0.25,
         "outputPrice": 1.0
       }
     ]
@@ -2039,8 +2039,8 @@
     "models": [
       {
         "name": "inkling-2-mini",
-        "inputPrice": 0.06,
-        "outputPrice": 0.24
+        "inputPrice": 0.075,
+        "outputPrice": 0.3
       },
       {
         "name": "inkling-2-mini:tee",
@@ -2189,8 +2189,8 @@
       },
       {
         "name": "glm-5.1",
-        "inputPrice": 0.9394,
-        "outputPrice": 2.9524
+        "inputPrice": 1.4,
+        "outputPrice": 4.4
       },
       {
         "name": "glm-5.1:tee",
