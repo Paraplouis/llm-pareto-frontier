@@ -79,8 +79,8 @@
       },
       {
         "name": "qwen3.8-27b",
-        "inputPrice": 0.45,
-        "outputPrice": 3.0
+        "inputPrice": 0.035,
+        "outputPrice": 1.5
       },
       {
         "name": "qwen3.8-27b:batch",
@@ -104,8 +104,8 @@
       },
       {
         "name": "qwen3.7-plus",
-        "inputPrice": 0.2208,
-        "outputPrice": 0.8808
+        "inputPrice": 0.32,
+        "outputPrice": 1.28
       },
       {
         "name": "qwen3.7-plus:batch",
@@ -563,9 +563,19 @@
     "provider": "DeepSeek",
     "models": [
       {
+        "name": "deepseek-v4.1-flash-1214",
+        "inputPrice": 0.018,
+        "outputPrice": 0.38
+      },
+      {
+        "name": "deepseek-v4.1-flash-1214:batch",
+        "inputPrice": 0.05,
+        "outputPrice": 0.2
+      },
+      {
         "name": "deepseek-v4.1-flash-1017",
-        "inputPrice": 0.15,
-        "outputPrice": 0.6
+        "inputPrice": 0.036,
+        "outputPrice": 0.5
       },
       {
         "name": "deepseek-v4.1-flash-1017:batch",
@@ -610,7 +620,7 @@
       {
         "name": "deepseek-v4-pro",
         "inputPrice": 0.8882,
-        "outputPrice": 1.5069
+        "outputPrice": 1.5075
       },
       {
         "name": "deepseek-v4-flash",
@@ -824,8 +834,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0675,
-        "outputPrice": 0.2025
+        "inputPrice": 0.09,
+        "outputPrice": 0.27
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -1219,7 +1229,7 @@
     "models": [
       {
         "name": "kimi-k3.1-pro",
-        "inputPrice": 0.23,
+        "inputPrice": 0.21,
         "outputPrice": 8.1
       },
       {
@@ -1229,8 +1239,8 @@
       },
       {
         "name": "kimi-k3",
-        "inputPrice": 1.5,
-        "outputPrice": 7.5
+        "inputPrice": 0.192,
+        "outputPrice": 15.9
       },
       {
         "name": "kimi-k3:batch",
@@ -1299,13 +1309,13 @@
       },
       {
         "name": "nemotron-3.5-lightning",
-        "inputPrice": 0.02,
-        "outputPrice": 0.09
+        "inputPrice": 0.03,
+        "outputPrice": 0.15
       },
       {
         "name": "nemotron-3-ultra-550b-a55b",
-        "inputPrice": 0.3,
-        "outputPrice": 1.2
+        "inputPrice": 0.5,
+        "outputPrice": 2.2
       },
       {
         "name": "nemotron-3-super-120b-a12b",
@@ -1539,8 +1549,8 @@
       },
       {
         "name": "gpt-5.6-sol",
-        "inputPrice": 5.5,
-        "outputPrice": 33.0
+        "inputPrice": 5.0,
+        "outputPrice": 30.0
       },
       {
         "name": "gpt-5.6-sol:batch",
@@ -1879,7 +1889,7 @@
     "models": [
       {
         "name": "beam-1.0-501b-a23b",
-        "inputPrice": 0.25,
+        "inputPrice": 0.3,
         "outputPrice": 1.0
       }
     ]
@@ -2159,8 +2169,8 @@
       },
       {
         "name": "glm-5.3-flash",
-        "inputPrice": 0.074,
-        "outputPrice": 0.24
+        "inputPrice": 0.042,
+        "outputPrice": 0.184
       },
       {
         "name": "glm-5.3-flash:batch",
@@ -2219,8 +2229,8 @@
       },
       {
         "name": "glm-4.7",
-        "inputPrice": 0.6,
-        "outputPrice": 2.2
+        "inputPrice": 0.4,
+        "outputPrice": 1.75
       },
       {
         "name": "glm-4.6v",
@@ -2269,8 +2279,8 @@
       },
       {
         "name": "ling-3.1-flash",
-        "inputPrice": 0.3,
-        "outputPrice": 0.9
+        "inputPrice": 0.075,
+        "outputPrice": 0.225
       },
       {
         "name": "ling-3.0-flash-vl",
