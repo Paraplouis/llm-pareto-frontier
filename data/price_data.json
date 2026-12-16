@@ -38,6 +38,11 @@
     "provider": "Alibaba",
     "models": [
       {
+        "name": "qwen3.8-flash-next",
+        "inputPrice": 0.15,
+        "outputPrice": 0.5
+      },
+      {
         "name": "qwen4-35b-a3b",
         "inputPrice": 0.024,
         "outputPrice": 0.144
@@ -129,8 +134,8 @@
       },
       {
         "name": "qwen3.6-35b-a3b",
-        "inputPrice": 0.12,
-        "outputPrice": 0.9
+        "inputPrice": 0.117,
+        "outputPrice": 0.878
       },
       {
         "name": "qwen3.6-27b",
@@ -149,12 +154,12 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.085,
-        "outputPrice": 0.125
+        "inputPrice": 0.074,
+        "outputPrice": 0.108
       },
       {
         "name": "qwen3.5-35b-a3b",
-        "inputPrice": 0.14,
+        "inputPrice": 0.15,
         "outputPrice": 1.0
       },
       {
@@ -564,8 +569,8 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.018,
-        "outputPrice": 0.38
+        "inputPrice": 0.3,
+        "outputPrice": 1.2
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
@@ -574,8 +579,8 @@
       },
       {
         "name": "deepseek-v4.1-flash-1017",
-        "inputPrice": 0.036,
-        "outputPrice": 0.5
+        "inputPrice": 0.045,
+        "outputPrice": 0.25
       },
       {
         "name": "deepseek-v4.1-flash-1017:batch",
@@ -604,8 +609,8 @@
       },
       {
         "name": "deepseek-v4-pro-0813",
-        "inputPrice": 0.55,
-        "outputPrice": 2.0
+        "inputPrice": 1.32,
+        "outputPrice": 3.96
       },
       {
         "name": "deepseek-v4-flash-0731",
@@ -619,8 +624,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.8882,
-        "outputPrice": 1.5075
+        "inputPrice": 0.4902,
+        "outputPrice": 1.5027
       },
       {
         "name": "deepseek-v4-flash",
@@ -659,8 +664,8 @@
       },
       {
         "name": "deepseek-chat",
-        "inputPrice": 0.32,
-        "outputPrice": 0.89
+        "inputPrice": 0.2574,
+        "outputPrice": 1.0287
       }
     ]
   },
@@ -986,6 +991,16 @@
         "name": "lfm-2.5-24b-a2b",
         "inputPrice": 0.05,
         "outputPrice": 0.7
+      }
+    ]
+  },
+  {
+    "provider": "MagicPath",
+    "models": [
+      {
+        "name": "juice-1",
+        "inputPrice": 4.0,
+        "outputPrice": 22.0
       }
     ]
   },
@@ -2059,8 +2074,8 @@
       },
       {
         "name": "inkling-2-small",
-        "inputPrice": 0.3,
-        "outputPrice": 1.0
+        "inputPrice": 0.15,
+        "outputPrice": 0.5
       },
       {
         "name": "inkling-small",
@@ -2084,8 +2099,8 @@
     "models": [
       {
         "name": "solar-mini-4-5",
-        "inputPrice": 0.01,
-        "outputPrice": 0.04
+        "inputPrice": 0.03,
+        "outputPrice": 0.12
       },
       {
         "name": "solar-pro-4-contributor",
@@ -2169,8 +2184,8 @@
       },
       {
         "name": "glm-5.3-flash",
-        "inputPrice": 0.042,
-        "outputPrice": 0.184
+        "inputPrice": 0.074,
+        "outputPrice": 0.24
       },
       {
         "name": "glm-5.3-flash:batch",
@@ -2199,8 +2214,8 @@
       },
       {
         "name": "glm-5.1",
-        "inputPrice": 1.4,
-        "outputPrice": 4.4
+        "inputPrice": 0.9394,
+        "outputPrice": 2.9524
       },
       {
         "name": "glm-5.1:tee",
@@ -2281,11 +2296,6 @@
         "name": "ling-3.1-flash",
         "inputPrice": 0.075,
         "outputPrice": 0.225
-      },
-      {
-        "name": "ling-3.0-flash-vl",
-        "inputPrice": 0.06,
-        "outputPrice": 0.18
       },
       {
         "name": "ling-3.0-flash",
