@@ -134,8 +134,8 @@
       },
       {
         "name": "qwen3.6-35b-a3b",
-        "inputPrice": 0.117,
-        "outputPrice": 0.878
+        "inputPrice": 0.12,
+        "outputPrice": 0.9
       },
       {
         "name": "qwen3.6-27b",
@@ -154,13 +154,13 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.074,
-        "outputPrice": 0.108
+        "inputPrice": 0.085,
+        "outputPrice": 0.125
       },
       {
         "name": "qwen3.5-35b-a3b",
-        "inputPrice": 0.15,
-        "outputPrice": 1.0
+        "inputPrice": 0.065,
+        "outputPrice": 0.75
       },
       {
         "name": "qwen3.5-27b",
@@ -209,8 +209,8 @@
       },
       {
         "name": "qwen3-vl-235b-a22b-instruct",
-        "inputPrice": 0.2,
-        "outputPrice": 0.88
+        "inputPrice": 0.21,
+        "outputPrice": 1.9
       },
       {
         "name": "qwen3-coder-flash",
@@ -219,7 +219,7 @@
       },
       {
         "name": "qwen3-next-80b-a3b-instruct",
-        "inputPrice": 0.09,
+        "inputPrice": 0.1,
         "outputPrice": 1.1
       },
       {
@@ -569,18 +569,18 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.3,
-        "outputPrice": 1.2
+        "inputPrice": 0.035,
+        "outputPrice": 0.22
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
         "inputPrice": 0.05,
-        "outputPrice": 0.2
+        "outputPrice": 0.15
       },
       {
         "name": "deepseek-v4.1-flash-1017",
-        "inputPrice": 0.045,
-        "outputPrice": 0.25
+        "inputPrice": 0.1,
+        "outputPrice": 0.4
       },
       {
         "name": "deepseek-v4.1-flash-1017:batch",
@@ -609,8 +609,8 @@
       },
       {
         "name": "deepseek-v4-pro-0813",
-        "inputPrice": 1.32,
-        "outputPrice": 3.96
+        "inputPrice": 0.66,
+        "outputPrice": 1.98
       },
       {
         "name": "deepseek-v4-flash-0731",
@@ -624,8 +624,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.4902,
-        "outputPrice": 1.5027
+        "inputPrice": 0.6947,
+        "outputPrice": 1.544
       },
       {
         "name": "deepseek-v4-flash",
@@ -839,8 +839,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.09,
-        "outputPrice": 0.27
+        "inputPrice": 0.0765,
+        "outputPrice": 0.2295
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -999,14 +999,19 @@
     "models": [
       {
         "name": "juice-1",
-        "inputPrice": 4.0,
-        "outputPrice": 22.0
+        "inputPrice": 3.2,
+        "outputPrice": 17.6
       }
     ]
   },
   {
     "provider": "Meta",
     "models": [
+      {
+        "name": "muse-ember-1.1",
+        "inputPrice": 0.07,
+        "outputPrice": 0.35
+      },
       {
         "name": "muse-ember",
         "inputPrice": 0.1,
@@ -1114,8 +1119,8 @@
       },
       {
         "name": "minimax-m3.1-flash",
-        "inputPrice": 0.15,
-        "outputPrice": 0.6
+        "inputPrice": 0.075,
+        "outputPrice": 0.3
       },
       {
         "name": "minimax-m3",
