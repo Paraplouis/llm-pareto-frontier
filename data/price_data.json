@@ -38,14 +38,9 @@
     "provider": "Alibaba",
     "models": [
       {
-        "name": "qwen3.8-flash-next",
-        "inputPrice": 0.15,
-        "outputPrice": 0.5
-      },
-      {
         "name": "qwen4-35b-a3b",
-        "inputPrice": 0.024,
-        "outputPrice": 0.144
+        "inputPrice": 0.02,
+        "outputPrice": 0.15
       },
       {
         "name": "qwen4-35b-a3b:tee",
@@ -84,8 +79,8 @@
       },
       {
         "name": "qwen3.8-27b",
-        "inputPrice": 0.035,
-        "outputPrice": 1.5
+        "inputPrice": 0.04,
+        "outputPrice": 1.35
       },
       {
         "name": "qwen3.8-27b:batch",
@@ -134,8 +129,8 @@
       },
       {
         "name": "qwen3.6-35b-a3b",
-        "inputPrice": 0.12,
-        "outputPrice": 0.9
+        "inputPrice": 0.117,
+        "outputPrice": 0.878
       },
       {
         "name": "qwen3.6-27b",
@@ -189,8 +184,8 @@
       },
       {
         "name": "qwen3.5-397b-a17b",
-        "inputPrice": 0.6,
-        "outputPrice": 3.6
+        "inputPrice": 0.45,
+        "outputPrice": 3.0
       },
       {
         "name": "qwen3-coder-next",
@@ -569,8 +564,8 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.035,
-        "outputPrice": 0.22
+        "inputPrice": 0.034,
+        "outputPrice": 0.46
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
@@ -624,8 +619,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.6947,
-        "outputPrice": 1.544
+        "inputPrice": 0.8435,
+        "outputPrice": 1.5381
       },
       {
         "name": "deepseek-v4-flash",
@@ -634,8 +629,8 @@
       },
       {
         "name": "deepseek-v3.2",
-        "inputPrice": 0.28,
-        "outputPrice": 0.42
+        "inputPrice": 0.26,
+        "outputPrice": 0.38
       },
       {
         "name": "deepseek-v3.2-exp",
@@ -839,8 +834,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0765,
-        "outputPrice": 0.2295
+        "inputPrice": 0.09,
+        "outputPrice": 0.27
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -1148,6 +1143,16 @@
     "provider": "Mistral",
     "models": [
       {
+        "name": "mistral-5-flash",
+        "inputPrice": 0.105,
+        "outputPrice": 0.3
+      },
+      {
+        "name": "mistral-5-nano",
+        "inputPrice": 0.0525,
+        "outputPrice": 0.15
+      },
+      {
         "name": "pixtral-large-2502",
         "inputPrice": 2.0,
         "outputPrice": 6.0
@@ -1249,7 +1254,7 @@
     "models": [
       {
         "name": "kimi-k3.1-pro",
-        "inputPrice": 0.21,
+        "inputPrice": 0.207,
         "outputPrice": 8.1
       },
       {
@@ -1301,11 +1306,6 @@
         "name": "morph-v3-fast",
         "inputPrice": 0.8,
         "outputPrice": 1.2
-      },
-      {
-        "name": "morph-v3-fast:batch",
-        "inputPrice": 0.4,
-        "outputPrice": 0.6
       }
     ]
   },
@@ -1334,8 +1334,8 @@
       },
       {
         "name": "nemotron-3-ultra-550b-a55b",
-        "inputPrice": 0.5,
-        "outputPrice": 2.2
+        "inputPrice": 0.3,
+        "outputPrice": 1.2
       },
       {
         "name": "nemotron-3-super-120b-a12b",
@@ -1899,8 +1899,8 @@
     "models": [
       {
         "name": "daisyrose-27b",
-        "inputPrice": 0.15,
-        "outputPrice": 1.875
+        "inputPrice": 0.2,
+        "outputPrice": 2.5
       }
     ]
   },
@@ -1909,8 +1909,8 @@
     "models": [
       {
         "name": "beam-1.0-501b-a23b",
-        "inputPrice": 0.3,
-        "outputPrice": 1.0
+        "inputPrice": 0.125,
+        "outputPrice": 0.4
       }
     ]
   },
@@ -2219,8 +2219,8 @@
       },
       {
         "name": "glm-5.1",
-        "inputPrice": 0.9394,
-        "outputPrice": 2.9524
+        "inputPrice": 1.4,
+        "outputPrice": 4.4
       },
       {
         "name": "glm-5.1:tee",
