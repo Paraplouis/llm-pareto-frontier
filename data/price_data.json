@@ -94,8 +94,8 @@
       },
       {
         "name": "qwen3.8-27b:tee",
-        "inputPrice": 0.075,
-        "outputPrice": 1.56
+        "inputPrice": 0.04,
+        "outputPrice": 1.25
       },
       {
         "name": "qwen3.8-2.4t-a95b",
@@ -134,8 +134,8 @@
       },
       {
         "name": "qwen3.6-35b-a3b",
-        "inputPrice": 0.12,
-        "outputPrice": 0.9
+        "inputPrice": 0.117,
+        "outputPrice": 0.878
       },
       {
         "name": "qwen3.6-27b",
@@ -154,8 +154,8 @@
       },
       {
         "name": "qwen3.5-9b",
-        "inputPrice": 0.085,
-        "outputPrice": 0.125
+        "inputPrice": 0.081,
+        "outputPrice": 0.119
       },
       {
         "name": "qwen3.5-35b-a3b",
@@ -239,8 +239,8 @@
       },
       {
         "name": "qwen3-235b-a22b-2507",
-        "inputPrice": 0.09,
-        "outputPrice": 0.55
+        "inputPrice": 0.14,
+        "outputPrice": 0.8
       },
       {
         "name": "qwen3-30b-a3b",
@@ -322,6 +322,16 @@
   {
     "provider": "Anthropic",
     "models": [
+      {
+        "name": "claude-opus-5.6",
+        "inputPrice": 4.0,
+        "outputPrice": 20.0
+      },
+      {
+        "name": "claude-sonnet-5.6",
+        "inputPrice": 2.0,
+        "outputPrice": 10.0
+      },
       {
         "name": "claude-fable-5.2",
         "inputPrice": 8.0,
@@ -580,7 +590,7 @@
       {
         "name": "deepseek-v4.1-flash-1214:batch",
         "inputPrice": 0.045,
-        "outputPrice": 0.2
+        "outputPrice": 0.196
       },
       {
         "name": "deepseek-v4.1-flash-1214:tee",
@@ -604,8 +614,8 @@
       },
       {
         "name": "deepseek-v4.1-flash",
-        "inputPrice": 0.05,
-        "outputPrice": 0.48
+        "inputPrice": 0.13,
+        "outputPrice": 0.59
       },
       {
         "name": "deepseek-v4.1-flash:batch",
@@ -634,8 +644,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.8812,
-        "outputPrice": 1.5082
+        "inputPrice": 0.7437,
+        "outputPrice": 1.5099
       },
       {
         "name": "deepseek-v4-flash",
@@ -859,8 +869,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0562,
-        "outputPrice": 0.1688
+        "inputPrice": 0.0638,
+        "outputPrice": 0.1913
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -934,8 +944,8 @@
       },
       {
         "name": "gemma-3-4b-it",
-        "inputPrice": 0.04,
-        "outputPrice": 0.05
+        "inputPrice": 0.05,
+        "outputPrice": 0.1
       },
       {
         "name": "gemma-3-12b-it",
@@ -945,7 +955,7 @@
       {
         "name": "gemma-3-27b-it",
         "inputPrice": 0.08,
-        "outputPrice": 0.45
+        "outputPrice": 0.16
       },
       {
         "name": "gemma-2-27b-it",
@@ -1274,13 +1284,18 @@
     "models": [
       {
         "name": "kimi-k3.1-pro",
-        "inputPrice": 0.207,
-        "outputPrice": 8.1
+        "inputPrice": 0.2298,
+        "outputPrice": 8.991
       },
       {
         "name": "kimi-k3.1-pro:batch",
         "inputPrice": 0.372,
         "outputPrice": 5.583
+      },
+      {
+        "name": "kimi-k3.1-pro:tee",
+        "inputPrice": 4.0,
+        "outputPrice": 20.0
       },
       {
         "name": "kimi-k3",
@@ -1309,8 +1324,8 @@
       },
       {
         "name": "kimi-k2.5",
-        "inputPrice": 0.5,
-        "outputPrice": 2.5
+        "inputPrice": 0.6,
+        "outputPrice": 3.0
       }
     ]
   },
@@ -1354,8 +1369,8 @@
       },
       {
         "name": "nemotron-3.5-lightning",
-        "inputPrice": 0.02,
-        "outputPrice": 0.096
+        "inputPrice": 0.025,
+        "outputPrice": 0.1
       },
       {
         "name": "nemotron-3-ultra-550b-a55b",
@@ -1397,6 +1412,11 @@
   {
     "provider": "OpenAI",
     "models": [
+      {
+        "name": "gpt-6.2-cyber",
+        "inputPrice": 40.0,
+        "outputPrice": 200.0
+      },
       {
         "name": "gpt-6.3-astra",
         "inputPrice": 8.0,
@@ -2050,6 +2070,16 @@
     ]
   },
   {
+    "provider": "Subquadratic",
+    "models": [
+      {
+        "name": "subq-savant-1.5",
+        "inputPrice": 0.05,
+        "outputPrice": 0.25
+      }
+    ]
+  },
+  {
     "provider": "TNG",
     "models": [
       {
@@ -2128,6 +2158,11 @@
         "outputPrice": 0.5
       },
       {
+        "name": "inkling-2-small:tee",
+        "inputPrice": 0.3,
+        "outputPrice": 1.0
+      },
+      {
         "name": "inkling-small",
         "inputPrice": 0.45,
         "outputPrice": 1.2
@@ -2169,8 +2204,8 @@
     "models": [
       {
         "name": "dolphin-mistral-24b-venice-edition",
-        "inputPrice": 0.2,
-        "outputPrice": 0.9
+        "inputPrice": 0.1,
+        "outputPrice": 0.45
       }
     ]
   },
@@ -2249,13 +2284,18 @@
       },
       {
         "name": "glm-5.3",
-        "inputPrice": 0.0697,
-        "outputPrice": 1.4
+        "inputPrice": 0.0774,
+        "outputPrice": 1.554
       },
       {
         "name": "glm-5.3:batch",
         "inputPrice": 0.28,
         "outputPrice": 1.249
+      },
+      {
+        "name": "glm-5.3:tee",
+        "inputPrice": 1.8,
+        "outputPrice": 5.75
       },
       {
         "name": "glm-5.2",
