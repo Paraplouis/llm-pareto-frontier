@@ -159,8 +159,8 @@
       },
       {
         "name": "qwen3.5-35b-a3b",
-        "inputPrice": 0.065,
-        "outputPrice": 0.75
+        "inputPrice": 0.15,
+        "outputPrice": 1.0
       },
       {
         "name": "qwen3.5-27b",
@@ -219,7 +219,7 @@
       },
       {
         "name": "qwen3-next-80b-a3b-instruct",
-        "inputPrice": 0.1,
+        "inputPrice": 0.09,
         "outputPrice": 1.1
       },
       {
@@ -594,13 +594,13 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.15,
-        "outputPrice": 0.6
+        "inputPrice": 0.011,
+        "outputPrice": 0.1
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
-        "inputPrice": 0.045,
-        "outputPrice": 0.141
+        "inputPrice": 0.024,
+        "outputPrice": 0.088
       },
       {
         "name": "deepseek-v4.1-flash-1214:tee",
@@ -654,8 +654,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.7539,
-        "outputPrice": 1.5028
+        "inputPrice": 0.7454,
+        "outputPrice": 1.5157
       },
       {
         "name": "deepseek-v4-flash",
@@ -736,6 +736,11 @@
         "name": "gemini-nano-banana-3",
         "inputPrice": 1.5,
         "outputPrice": 7.5
+      },
+      {
+        "name": "gemini-nano-banana-3:batch",
+        "inputPrice": 0.75,
+        "outputPrice": 3.75
       },
       {
         "name": "gemini-4-neon",
@@ -954,8 +959,8 @@
       },
       {
         "name": "gemma-3-4b-it",
-        "inputPrice": 0.04,
-        "outputPrice": 0.05
+        "inputPrice": 0.05,
+        "outputPrice": 0.1
       },
       {
         "name": "gemma-3-12b-it",
@@ -1039,8 +1044,8 @@
     "models": [
       {
         "name": "juice-1",
-        "inputPrice": 3.2,
-        "outputPrice": 17.6
+        "inputPrice": 4.0,
+        "outputPrice": 22.0
       }
     ]
   },
@@ -1294,8 +1299,8 @@
     "models": [
       {
         "name": "kimi-k3.1-pro",
-        "inputPrice": 0.2298,
-        "outputPrice": 8.991
+        "inputPrice": 0.3,
+        "outputPrice": 8.0
       },
       {
         "name": "kimi-k3.1-pro:batch",
@@ -1619,8 +1624,8 @@
       },
       {
         "name": "gpt-5.6-sol",
-        "inputPrice": 5.0,
-        "outputPrice": 30.0
+        "inputPrice": 5.5,
+        "outputPrice": 33.0
       },
       {
         "name": "gpt-5.6-sol:batch",
@@ -2139,8 +2144,8 @@
     "models": [
       {
         "name": "inkling-2-mini",
-        "inputPrice": 0.0248,
-        "outputPrice": 0.099
+        "inputPrice": 0.06,
+        "outputPrice": 0.24
       },
       {
         "name": "inkling-2-mini:tee",
@@ -2264,8 +2269,8 @@
       },
       {
         "name": "glm-5.3-flash",
-        "inputPrice": 0.11,
-        "outputPrice": 0.6
+        "inputPrice": 0.075,
+        "outputPrice": 0.25
       },
       {
         "name": "glm-5.3-flash:batch",
