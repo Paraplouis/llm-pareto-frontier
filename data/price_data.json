@@ -159,7 +159,7 @@
       },
       {
         "name": "qwen3.5-35b-a3b",
-        "inputPrice": 0.15,
+        "inputPrice": 0.14,
         "outputPrice": 1.0
       },
       {
@@ -594,18 +594,18 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.011,
+        "inputPrice": 0.02,
         "outputPrice": 0.1
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
-        "inputPrice": 0.024,
-        "outputPrice": 0.088
+        "inputPrice": 0.025,
+        "outputPrice": 0.15
       },
       {
         "name": "deepseek-v4.1-flash-1214:tee",
-        "inputPrice": 0.55,
-        "outputPrice": 1.4
+        "inputPrice": 0.21,
+        "outputPrice": 1.1
       },
       {
         "name": "deepseek-v4.1-flash-1017",
@@ -619,8 +619,8 @@
       },
       {
         "name": "deepseek-v4.1-flash-1017:tee",
-        "inputPrice": 0.3,
-        "outputPrice": 1.2
+        "inputPrice": 0.21,
+        "outputPrice": 1.1
       },
       {
         "name": "deepseek-v4.1-flash",
@@ -654,8 +654,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.7454,
-        "outputPrice": 1.5157
+        "inputPrice": 0.8789,
+        "outputPrice": 1.5146
       },
       {
         "name": "deepseek-v4-flash",
@@ -1134,8 +1134,8 @@
       },
       {
         "name": "llama-3.1-8b-instruct",
-        "inputPrice": 0.05,
-        "outputPrice": 0.08
+        "inputPrice": 0.02,
+        "outputPrice": 0.04
       }
     ]
   },
@@ -1324,8 +1324,8 @@
       },
       {
         "name": "kimi-k3:tee",
-        "inputPrice": 1.85,
-        "outputPrice": 9.5
+        "inputPrice": 2.3,
+        "outputPrice": 12.0
       },
       {
         "name": "kimi-k2.7-code",
@@ -2093,9 +2093,14 @@
     "provider": "Tencent",
     "models": [
       {
+        "name": "hy4.1-flash",
+        "inputPrice": 0.035,
+        "outputPrice": 0.1405
+      },
+      {
         "name": "hy4-flash",
-        "inputPrice": 0.07,
-        "outputPrice": 0.281
+        "inputPrice": 0.035,
+        "outputPrice": 0.1405
       },
       {
         "name": "hy4",
@@ -2144,8 +2149,8 @@
     "models": [
       {
         "name": "inkling-2-mini",
-        "inputPrice": 0.06,
-        "outputPrice": 0.24
+        "inputPrice": 0.0248,
+        "outputPrice": 0.099
       },
       {
         "name": "inkling-2-mini:tee",
@@ -2161,11 +2166,6 @@
         "name": "inkling-2-small:tee",
         "inputPrice": 0.3,
         "outputPrice": 1.0
-      },
-      {
-        "name": "inkling-small",
-        "inputPrice": 0.45,
-        "outputPrice": 1.2
       },
       {
         "name": "inkling-small:batch",
@@ -2304,8 +2304,8 @@
       },
       {
         "name": "glm-5.1",
-        "inputPrice": 1.25,
-        "outputPrice": 4.0
+        "inputPrice": 0.966,
+        "outputPrice": 3.036
       },
       {
         "name": "glm-5.1:tee",
