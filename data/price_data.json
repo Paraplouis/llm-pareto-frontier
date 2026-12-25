@@ -599,8 +599,8 @@
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
-        "inputPrice": 0.025,
-        "outputPrice": 0.15
+        "inputPrice": 0.027,
+        "outputPrice": 0.159
       },
       {
         "name": "deepseek-v4.1-flash-1214:tee",
@@ -609,8 +609,8 @@
       },
       {
         "name": "deepseek-v4.1-flash-1017",
-        "inputPrice": 0.098,
-        "outputPrice": 0.294
+        "inputPrice": 0.04,
+        "outputPrice": 0.3
       },
       {
         "name": "deepseek-v4.1-flash-1017:batch",
@@ -624,8 +624,8 @@
       },
       {
         "name": "deepseek-v4.1-flash",
-        "inputPrice": 0.13,
-        "outputPrice": 0.59
+        "inputPrice": 0.05,
+        "outputPrice": 0.24
       },
       {
         "name": "deepseek-v4.1-flash:batch",
@@ -639,8 +639,8 @@
       },
       {
         "name": "deepseek-v4-pro-0813",
-        "inputPrice": 0.66,
-        "outputPrice": 1.98
+        "inputPrice": 1.32,
+        "outputPrice": 3.96
       },
       {
         "name": "deepseek-v4-flash-0731",
@@ -654,8 +654,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.8789,
-        "outputPrice": 1.5146
+        "inputPrice": 0.89,
+        "outputPrice": 1.5069
       },
       {
         "name": "deepseek-v4-flash",
@@ -884,8 +884,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0638,
-        "outputPrice": 0.1913
+        "inputPrice": 0.0562,
+        "outputPrice": 0.1688
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -894,8 +894,8 @@
       },
       {
         "name": "gemma-4-31b-it",
-        "inputPrice": 0.2,
-        "outputPrice": 0.4
+        "inputPrice": 0.069,
+        "outputPrice": 0.115
       },
       {
         "name": "gemma-4-31b-it:tee",
@@ -1297,6 +1297,11 @@
   {
     "provider": "MoonshotAI",
     "models": [
+      {
+        "name": "kimi-k3.2-flash",
+        "inputPrice": 0.3,
+        "outputPrice": 1.2
+      },
       {
         "name": "kimi-k3.1-pro",
         "inputPrice": 0.3,
@@ -2284,8 +2289,8 @@
       },
       {
         "name": "glm-5.3",
-        "inputPrice": 0.0774,
-        "outputPrice": 1.554
+        "inputPrice": 0.45,
+        "outputPrice": 2.0
       },
       {
         "name": "glm-5.3:batch",
