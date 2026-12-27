@@ -84,8 +84,8 @@
       },
       {
         "name": "qwen3.8-27b",
-        "inputPrice": 0.06,
-        "outputPrice": 1.96
+        "inputPrice": 0.04,
+        "outputPrice": 2.3
       },
       {
         "name": "qwen3.8-27b:batch",
@@ -305,12 +305,12 @@
       {
         "name": "ergo-1.0:batch",
         "inputPrice": 0.5,
-        "outputPrice": 1.286
+        "outputPrice": 1.337
       },
       {
         "name": "ergo-1.0:tee",
-        "inputPrice": 0.85,
-        "outputPrice": 2.65
+        "inputPrice": 1.6,
+        "outputPrice": 5.05
       },
       {
         "name": "nova-2-lite-v1",
@@ -609,13 +609,13 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.02,
-        "outputPrice": 0.1
+        "inputPrice": 0.15,
+        "outputPrice": 0.6
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
-        "inputPrice": 0.026,
-        "outputPrice": 0.151
+        "inputPrice": 0.015,
+        "outputPrice": 0.086
       },
       {
         "name": "deepseek-v4.1-flash-1214:tee",
@@ -624,8 +624,8 @@
       },
       {
         "name": "deepseek-v4.1-flash-1017",
-        "inputPrice": 0.045,
-        "outputPrice": 0.25
+        "inputPrice": 0.04,
+        "outputPrice": 0.3
       },
       {
         "name": "deepseek-v4.1-flash-1017:batch",
@@ -634,8 +634,8 @@
       },
       {
         "name": "deepseek-v4.1-flash-1017:tee",
-        "inputPrice": 0.21,
-        "outputPrice": 1.1
+        "inputPrice": 0.3,
+        "outputPrice": 1.2
       },
       {
         "name": "deepseek-v4.1-flash",
@@ -681,6 +681,11 @@
         "name": "deepseek-v3.2",
         "inputPrice": 0.26,
         "outputPrice": 0.38
+      },
+      {
+        "name": "deepseek-v3.2:tee",
+        "inputPrice": 1.42,
+        "outputPrice": 4.7
       },
       {
         "name": "deepseek-v3.2-exp",
@@ -914,8 +919,8 @@
       },
       {
         "name": "gemma-4-31b-it:tee",
-        "inputPrice": 0.096,
-        "outputPrice": 0.296
+        "inputPrice": 0.095,
+        "outputPrice": 0.29
       },
       {
         "name": "gemini-3.1-flash-lite-preview",
@@ -985,7 +990,7 @@
       {
         "name": "gemma-3-27b-it",
         "inputPrice": 0.08,
-        "outputPrice": 0.16
+        "outputPrice": 0.45
       },
       {
         "name": "gemma-2-27b-it",
@@ -1069,6 +1074,11 @@
     "models": [
       {
         "name": "muse-glimmer-1.5",
+        "inputPrice": 0.29,
+        "outputPrice": 1.2
+      },
+      {
+        "name": "muse-glimmer-1.5:tee",
         "inputPrice": 0.3,
         "outputPrice": 1.2
       },
@@ -1334,8 +1344,8 @@
       },
       {
         "name": "kimi-k3.1-pro:tee",
-        "inputPrice": 2.0,
-        "outputPrice": 10.0
+        "inputPrice": 2.7,
+        "outputPrice": 13.5
       },
       {
         "name": "kimi-k3",
@@ -1823,6 +1833,11 @@
         "outputPrice": 0.136
       },
       {
+        "name": "gpt-oss-120b:tee",
+        "inputPrice": 0.12,
+        "outputPrice": 0.5
+      },
+      {
         "name": "gpt-oss-20b",
         "inputPrice": 0.03,
         "outputPrice": 0.13
@@ -2119,8 +2134,8 @@
       },
       {
         "name": "hy4.1-flash:tee",
-        "inputPrice": 0.15,
-        "outputPrice": 0.6
+        "inputPrice": 0.6,
+        "outputPrice": 2.4
       },
       {
         "name": "hy4-flash",
@@ -2329,13 +2344,13 @@
       },
       {
         "name": "glm-5.1",
-        "inputPrice": 0.966,
-        "outputPrice": 3.036
+        "inputPrice": 1.95,
+        "outputPrice": 6.2
       },
       {
         "name": "glm-5.1:tee",
-        "inputPrice": 1.25,
-        "outputPrice": 4.0
+        "inputPrice": 1.95,
+        "outputPrice": 6.2
       },
       {
         "name": "glm-5v-turbo",
