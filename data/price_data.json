@@ -39,8 +39,8 @@
     "models": [
       {
         "name": "qwen4-35b-a3b",
-        "inputPrice": 0.02,
-        "outputPrice": 0.15
+        "inputPrice": 0.06,
+        "outputPrice": 0.36
       },
       {
         "name": "qwen4-35b-a3b:batch",
@@ -254,8 +254,8 @@
       },
       {
         "name": "qwen3-235b-a22b-2507",
-        "inputPrice": 0.14,
-        "outputPrice": 0.8
+        "inputPrice": 0.09,
+        "outputPrice": 0.55
       },
       {
         "name": "qwen3-30b-a3b",
@@ -304,8 +304,8 @@
       },
       {
         "name": "ergo-1.0:batch",
-        "inputPrice": 0.5,
-        "outputPrice": 1.337
+        "inputPrice": 0.489,
+        "outputPrice": 1.467
       },
       {
         "name": "ergo-1.0:tee",
@@ -604,12 +604,12 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.02,
-        "outputPrice": 0.1
+        "inputPrice": 0.015,
+        "outputPrice": 0.06
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
-        "inputPrice": 0.023,
+        "inputPrice": 0.038,
         "outputPrice": 0.135
       },
       {
@@ -664,8 +664,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.8587,
-        "outputPrice": 1.5217
+        "inputPrice": 0.8789,
+        "outputPrice": 1.5069
       },
       {
         "name": "deepseek-v4-flash",
@@ -909,8 +909,8 @@
       },
       {
         "name": "gemma-4-31b-it",
-        "inputPrice": 0.2,
-        "outputPrice": 0.4
+        "inputPrice": 0.103,
+        "outputPrice": 0.173
       },
       {
         "name": "gemma-4-31b-it:tee",
@@ -2174,8 +2174,8 @@
       },
       {
         "name": "inkling-2-small",
-        "inputPrice": 0.15,
-        "outputPrice": 0.5
+        "inputPrice": 0.19,
+        "outputPrice": 1.5
       },
       {
         "name": "inkling-2-small:tee",
@@ -2314,8 +2314,8 @@
       },
       {
         "name": "glm-5.2",
-        "inputPrice": 0.62,
-        "outputPrice": 2.42
+        "inputPrice": 0.065,
+        "outputPrice": 5.2
       },
       {
         "name": "glm-5.1",
