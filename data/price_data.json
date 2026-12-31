@@ -89,8 +89,8 @@
       },
       {
         "name": "qwen3.8-27b:batch",
-        "inputPrice": 0.16,
-        "outputPrice": 2.0
+        "inputPrice": 0.12,
+        "outputPrice": 1.5
       },
       {
         "name": "qwen3.8-27b:tee",
@@ -239,8 +239,8 @@
       },
       {
         "name": "qwen3-30b-a3b-instruct-2507",
-        "inputPrice": 0.09,
-        "outputPrice": 0.3
+        "inputPrice": 0.1,
+        "outputPrice": 0.32
       },
       {
         "name": "qwen3-30b-a3b-instruct-2507:tee",
@@ -304,8 +304,8 @@
       },
       {
         "name": "ergo-1.0:batch",
-        "inputPrice": 0.489,
-        "outputPrice": 1.467
+        "inputPrice": 0.458,
+        "outputPrice": 1.338
       },
       {
         "name": "ergo-1.0:tee",
@@ -604,13 +604,13 @@
     "models": [
       {
         "name": "deepseek-v4.1-flash-1214",
-        "inputPrice": 0.015,
-        "outputPrice": 0.06
+        "inputPrice": 0.15,
+        "outputPrice": 0.6
       },
       {
         "name": "deepseek-v4.1-flash-1214:batch",
-        "inputPrice": 0.038,
-        "outputPrice": 0.135
+        "inputPrice": 0.05,
+        "outputPrice": 0.15
       },
       {
         "name": "deepseek-v4.1-flash-1214:tee",
@@ -664,8 +664,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.8789,
-        "outputPrice": 1.5069
+        "inputPrice": 0.8991,
+        "outputPrice": 1.7982
       },
       {
         "name": "deepseek-v4-flash",
@@ -899,8 +899,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0638,
-        "outputPrice": 0.1913
+        "inputPrice": 0.0455,
+        "outputPrice": 0.221
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -909,8 +909,8 @@
       },
       {
         "name": "gemma-4-31b-it",
-        "inputPrice": 0.103,
-        "outputPrice": 0.173
+        "inputPrice": 0.087,
+        "outputPrice": 0.146
       },
       {
         "name": "gemma-4-31b-it:tee",
@@ -2114,8 +2114,8 @@
       },
       {
         "name": "hy4-flash",
-        "inputPrice": 0.035,
-        "outputPrice": 0.1405
+        "inputPrice": 0.05,
+        "outputPrice": 0.2
       },
       {
         "name": "hy4",
@@ -2299,8 +2299,8 @@
       },
       {
         "name": "glm-5.3",
-        "inputPrice": 0.45,
-        "outputPrice": 2.0
+        "inputPrice": 0.0774,
+        "outputPrice": 1.554
       },
       {
         "name": "glm-5.3:batch",
