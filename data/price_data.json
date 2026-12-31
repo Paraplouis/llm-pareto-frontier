@@ -39,8 +39,8 @@
     "models": [
       {
         "name": "qwen4-35b-a3b",
-        "inputPrice": 0.06,
-        "outputPrice": 0.36
+        "inputPrice": 0.02,
+        "outputPrice": 0.15
       },
       {
         "name": "qwen4-35b-a3b:batch",
@@ -304,8 +304,8 @@
       },
       {
         "name": "ergo-1.0:batch",
-        "inputPrice": 0.458,
-        "outputPrice": 1.338
+        "inputPrice": 0.44,
+        "outputPrice": 1.317
       },
       {
         "name": "ergo-1.0:tee",
@@ -664,8 +664,8 @@
       },
       {
         "name": "deepseek-v4-pro",
-        "inputPrice": 0.8991,
-        "outputPrice": 1.7982
+        "inputPrice": 1.3,
+        "outputPrice": 2.6
       },
       {
         "name": "deepseek-v4-flash",
@@ -909,8 +909,8 @@
       },
       {
         "name": "gemma-4-31b-it",
-        "inputPrice": 0.087,
-        "outputPrice": 0.146
+        "inputPrice": 0.079,
+        "outputPrice": 0.132
       },
       {
         "name": "gemma-4-31b-it:tee",
@@ -1140,16 +1140,6 @@
     ]
   },
   {
-    "provider": "Microsoft",
-    "models": [
-      {
-        "name": "phi-4",
-        "inputPrice": 0.07,
-        "outputPrice": 0.14
-      }
-    ]
-  },
-  {
     "provider": "MiniMax",
     "models": [
       {
@@ -1261,16 +1251,6 @@
         "name": "voxtral-small-24b-2507",
         "inputPrice": 0.1,
         "outputPrice": 0.3
-      },
-      {
-        "name": "codestral-2508",
-        "inputPrice": 0.3,
-        "outputPrice": 0.9
-      },
-      {
-        "name": "codestral-2508:batch",
-        "inputPrice": 0.15,
-        "outputPrice": 0.45
       },
       {
         "name": "mistral-small-3.2-24b-instruct",
@@ -1984,8 +1964,8 @@
     "models": [
       {
         "name": "beam-1.0-501b-a23b",
-        "inputPrice": 0.125,
-        "outputPrice": 0.4
+        "inputPrice": 0.26,
+        "outputPrice": 1.0
       }
     ]
   },
@@ -2264,6 +2244,11 @@
     "models": [
       {
         "name": "glm-5.4",
+        "inputPrice": 1.4,
+        "outputPrice": 4.4
+      },
+      {
+        "name": "glm-5.4:tee",
         "inputPrice": 1.4,
         "outputPrice": 4.4
       },
