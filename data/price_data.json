@@ -234,8 +234,8 @@
       },
       {
         "name": "qwen3-coder-30b-a3b-instruct",
-        "inputPrice": 0.07,
-        "outputPrice": 0.28
+        "inputPrice": 0.15,
+        "outputPrice": 0.6
       },
       {
         "name": "qwen3-30b-a3b-instruct-2507",
@@ -634,8 +634,8 @@
       },
       {
         "name": "deepseek-v4.1-flash",
-        "inputPrice": 0.13,
-        "outputPrice": 0.59
+        "inputPrice": 0.05,
+        "outputPrice": 0.24
       },
       {
         "name": "deepseek-v4.1-flash:batch",
@@ -899,8 +899,8 @@
       },
       {
         "name": "gemma-4-26b-a4b-it",
-        "inputPrice": 0.0455,
-        "outputPrice": 0.221
+        "inputPrice": 0.0329,
+        "outputPrice": 0.1206
       },
       {
         "name": "gemma-4-26b-a4b-it:tee",
@@ -909,8 +909,8 @@
       },
       {
         "name": "gemma-4-31b-it",
-        "inputPrice": 0.059,
-        "outputPrice": 0.098
+        "inputPrice": 0.083,
+        "outputPrice": 0.14
       },
       {
         "name": "gemma-4-31b-it:tee",
@@ -2014,8 +2014,8 @@
     "models": [
       {
         "name": "river-1-base",
-        "inputPrice": 1.0,
-        "outputPrice": 5.0
+        "inputPrice": 0.5,
+        "outputPrice": 2.5
       }
     ]
   },
@@ -2198,6 +2198,11 @@
         "outputPrice": 0.36
       },
       {
+        "name": "solar-mini4",
+        "inputPrice": 0.05,
+        "outputPrice": 0.2
+      },
+      {
         "name": "solar-pro4",
         "inputPrice": 0.15,
         "outputPrice": 0.6
@@ -2309,13 +2314,13 @@
       },
       {
         "name": "glm-5.2",
-        "inputPrice": 0.065,
-        "outputPrice": 5.2
+        "inputPrice": 0.0845,
+        "outputPrice": 4.68
       },
       {
         "name": "glm-5.1",
-        "inputPrice": 1.95,
-        "outputPrice": 6.2
+        "inputPrice": 1.19,
+        "outputPrice": 3.74
       },
       {
         "name": "glm-5.1:tee",
